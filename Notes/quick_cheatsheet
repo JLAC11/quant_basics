@@ -7,4 +7,7 @@
 - Frequency of events is $\lambda$, and for Poisson processes, $\mathbb{E}(X)=\mathrm{Var}(X) = \lambda$
   - Underdispersed models are not Poisson but are those where $ \mathrm{Var}(X) < \mathbb{E}(X)$
   - Similarly, overdisperse models are not Poisson but are those where $ \mathrm{Var}(X) > \mathbb{E}(X)$
+- PMF: $\mathrm{P}(X=k) = \frac{\lambda^k}{k!}e^{-\lambda}$
   
+## Kernels
+Kernels are basically window functions (to weigh over different observations, for example)
